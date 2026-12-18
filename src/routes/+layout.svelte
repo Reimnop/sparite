@@ -20,13 +20,13 @@
 
   <title>Sparite</title>
   <meta name="title" content="Sparite" />
-  <meta name="description" content="Turn your pixel art into Project Arrhythmia prefabs!" />
+  <meta name="description" content="Turn your pixel art into Afterbeat prefabs!" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sparite.reimnop.com/" />
   <meta property="og:title" content="Sparite" />
-  <meta property="og:description" content="Turn your pixel art into Project Arrhythmia prefabs!" />
+  <meta property="og:description" content="Turn your pixel art into Afterbeat prefabs!" />
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
@@ -34,7 +34,7 @@
   <meta property="twitter:title" content="Sparite" />
   <meta
     property="twitter:description"
-    content="Turn your pixel art into Project Arrhythmia prefabs!"
+    content="Turn your pixel art into Afterbeat prefabs!"
   />
 </svelte:head>
 
