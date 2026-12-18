@@ -48,7 +48,7 @@
   <header class="m-4">
     <h1 class="text-center text-4xl font-bold">Sparite</h1>
     <p class="mt-2 text-center text-muted-foreground">
-      Turn your pixel art into Project Arrhythmia prefabs!
+      Turn your pixel art into Afterbeat prefabs!
     </p>
   </header>
 
