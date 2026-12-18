@@ -1,6 +1,6 @@
 # Sparite
 
-> Turn your pixel art into Project Arrhythmia prefabs!
+> Turn your pixel art into Afterbeat prefabs!
 
 ## Features
 
